@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ARI | Cosmic Studio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <nav class="navbar">
+        <div class="logo">ARI<span>.</span></div>
+        <div class="nav-text">COSMIC AI STUDIO</div>
+        <div class="status">
+            <span class="dot"></span> SYSTEM ONLINE
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="tag">✦ YOUR PERSONAL AI CREATIVE SPACE</p>
+
+            <h1>
+                Transform Your
+                <span>Imagination.</span>
+            </h1>
+
+            <p class="subtitle">
+                Upload your photo and let ARI transform it
+                into a beautiful cartoon artwork.
+            </p>
+        </section>
+
+        <section class="studio">
+
+            <div class="section-heading">
+                <h2>Cosmic Photo Studio</h2>
+                <p>UPLOAD • TRANSFORM • DOWNLOAD</p>
+            </div>
+
+            <div class="upload-box" id="uploadBox">
+
+                <div class="upload-icon">✧</div>
+
+                <h3>Upload Your Photo</h3>
+
+                <p>Drag & drop your image here</p>
+
+                <label for="photoInput" class="upload-btn">
+                    SELECT IMAGE
+                </label>
+
+                <input
+                    type="file"
+                    id="photoInput"
+                    accept="image/png,image/jpeg,image/webp"
+                    hidden
+                >
+
+                <small>PNG, JPG, WEBP • MAX 10 MB</small>
+
+            </div>
+
+
+<div class="style-selector">
+
+    <h3>✦ CHOOSE YOUR ART STYLE</h3>
+
+    <select id="styleSelect">
+        <option value="funny">😂 Funny Pop</option>
+        <option value="cartoon">🎨 Cartoon</option>
+        <option value="anime">✨ Anime</option>
+        <option value="comic">💥 Comic Art</option>
+        <option value="sketch">✏️ Pencil Sketch</option>
+        <option value="pixel">👾 Pixel Art</option>
+    </select>
+
+</div>
+
+
+            <div class="preview-section" id="previewSection">
+
+                <div class="preview-card">
+                    <h3>Original Image</h3>
+                    <img id="originalPreview" alt="Original photo">
+                </div>
+
+                <div class="preview-card">
+                    <h3>Cartoon Artwork</h3>
+                    <img id="cartoonPreview" alt="Cartoon result">
+                    <p id="resultPlaceholder">Your artwork will appear here</p>
+                </div>
+
+            </div>
+
+            <div class="actions">
+
+                <button id="transformBtn" disabled>
+                    ✦ TRANSFORM INTO CARTOON
+                </button>
+
+                <a id="downloadBtn" href="#" hidden>
+                    ↓ DOWNLOAD ARTWORK
+                </a>
+
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+        <footer>
+            <p>POWERED BY ARI INTELLIGENCE</p>
+            <p>© 2026 ARI COSMIC STUDIO</p>
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<footer class="creator-credit">
+    <p>© 2026</p>
+    <h4>PRANAV</h4>
+    <p>Designed & Developed with Creativity</p>
+    <small>All Rights Reserved.</small>
+</footer>
+
+</body>
+</html>
